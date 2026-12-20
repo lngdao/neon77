@@ -2,14 +2,7 @@
 
 A "terminal from 2077" look for [Claude Code](https://claude.com/claude-code): an animated ASCII cat that lives above the prompt and reacts to what the session is doing, a neon theme, and a two-line status line. Works on Windows, Linux and macOS.
 
-```
-    |\__/,|   (`\   ░▒▓ NEURAL LINK 34% ▓▒░  ICE 03  UP 00:42:17   ｱｶ7fﾃ3eｻ
-  _.|o o  |_   ) )  > jacking into shell ⠹
--(((---(((--------  last turn +12.3k tok · 4 tools · 18s
-
-▓ Fable 5.2 ▓ CTX ████████░░░░ 67% ▓ $0.42 ▓ 00:42:17 ▓ CACHE 91% ▓
-▓ main +3 ~2 ▓ EFFORT max ▓ FAST off ▓ 23:41 NIGHT CITY ▓
-```
+<img width="867" height="665" alt="image" src="https://github.com/user-attachments/assets/969bf36d-33e0-4668-af62-7f71f45afb8f" />
 
 ## What is in the box
 
